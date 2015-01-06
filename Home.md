@@ -5,7 +5,7 @@ How to Start Out
 
 * Follow this guide about hercules and getting your own mainframe running: [Running sweet Big Iron on your laptop](../blob/master/tutorial/mr_skillfull.txt)
 * Read [this whole blog](http://mainframed767.tumblr.com/) from the bottom to the top. You can skim most things but there’s a lot of good information there.
-* Once you’re up and running with everything working add a user using [this guide](../master/tutorial/add-users-to-mvs_patata.md).
+* Once you’re up and running with everything working add a user using [this guide](../blob/master/tutorial/add-users-to-mvs_patata.md).
 * Create your own logon CLIST to do something interesting
 * Create your own VTAM logon screen 
 * Compile netcat in OMVS (take a look at [NC110-OMVS](https://github.com/mainframed/NC110-OMVS)):  I leave it up to you to figure out how to upload it (there’s at least two ways I can think of)
