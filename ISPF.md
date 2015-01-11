@@ -12,7 +12,7 @@ DSLIST (Data Set List Utility)
 * `v` - View dataset contents
 * `e` - Edit dataset contents
 * `r` - Rename data set
-* 'z' - Compress a PDS (Partitioned Data Set) library
-* 'c' - Catalog data set
-* 'u' - Uncatalog data set
+* `z` - Compress a PDS (Partitioned Data Set) library
+* `c` - Catalog data set
+* `u` - Uncatalog data set
 
