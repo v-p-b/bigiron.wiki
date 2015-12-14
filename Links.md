@@ -18,6 +18,11 @@ Blogs
 -----
 * [Soldier of Fortran](http://mainframed767.tumblr.com/)
 * [HaHa Mainframes](http://mainframed.wordpress.com/)
+* [Bigendian Smalls - Mainframe Security](https://www.bigendiansmalls.com/)
+
+Code
+----
+* [zedsec390 @ GitHub](https://github.com/zedsec390)
 
 Hercules (the emulator)
 --------
