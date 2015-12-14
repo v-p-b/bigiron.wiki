@@ -23,6 +23,7 @@ Blogs
 Code
 ----
 * [zedsec390 @ GitHub](https://github.com/zedsec390)
+* [Metasploit Framework](https://github.com/rapid7/metasploit-framework/search?utf8=%E2%9C%93&q=mainframe)
 
 Hercules (the emulator)
 --------
