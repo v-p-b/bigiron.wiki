@@ -10,6 +10,12 @@ Guides
 ------
 * [TSO Online](http://www.und.edu/dept/itss/tsoinfo/tutor/home.html)
 
+Training
+--------
+* [SHARE](http://www.share.org)
+* [IBM z/OS basic skills education](http://www-01.ibm.com/support/knowledgecenter/zosbasics/com.ibm.zos.zbasics/lcmain.html)
+* [IBM z Systems: Course Materials for the community](http://www-03.ibm.com/systems/z/education/skills_coursematerials.html)
+
 Mailing Lists
 -------------
 * [bit.listserv.ibm-main](https://groups.google.com/forum/#!forum/bit.listserv.ibm-main)
